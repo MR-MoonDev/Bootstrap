@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <title>Utility Classes Demo</title>
+</head>
+<body class="p-4">
+
+  <!-- Background Color -->
+  <div class="bg-warning text-white p-3 mb-3">
+    bg-primary (Background Color)
+  </div>
+
+  <!-- Text Color -->
+  <div class="text-danger mb-3">
+    text-danger (Red Text)
+  </div>
+
+  <!-- Spacing (Margin + Padding) -->
+  <div class="bg-light p-4 mt-4 mb-3">
+    p-4 (Padding), mt-4 (Margin Top)
+  </div>
+
+  <!-- Border -->
+  <div class="border border-success p-3 mb-3" style="width:200px;">
+    border-success (Green Border)
+  </div>
+
+  <!-- Rounded Corners -->
+  <div class="bg-warning  p-5 rounded mb-3" style="width:200px;">
+    rounded (Rounded Corners)
+  </div>    
+
+  <!-- Width -->
+  <div class="bg-dark text-white p-2 w-100 mb-3" >
+    w-50 (Width 50%)
+  </div>
+
+  <!-- Height -->
+  <div class="bg-warning p-2 h-25 mb-3" style="height:100px;">
+    h-25 (Height percentage works when parent has height)
+  </div>
+
+  <!-- Shadow -->
+  <div class="bg-white p-3 shadow mb-3" style="width:200px;">
+    shadow (Box Shadow)
+  </div>
+
+  <!-- Display Flex -->
+  <div class="d-flex justify-content-center align-items-center bg-secondary text-white p-3 mb-3" style="height:80px;">
+    d-flex + center content
+  </div>
+
+  <!-- Text Alignment -->
+  <div class="text-center bg-light p-3 mb-3">
+    text-center (Center Text)
+  </div>
+
+  <!-- Position -->
+  <div class="position-relative bg-primary text-white p-3 mb-5" style="height:100px;">
+    Parent Box
+    <span class="position-absolute top-0 end-0 bg-danger p-1">ABSOLUTE</span>
+  </div>
+
+  <!-- Opacity -->
+  <div class="bg-success text-white p-3 opacity-50 mb-3">
+    opacity-50 (50% opacity)
+  </div>
+
+  <!-- Overflow -->
+  <div class="bg-light p-2 overflow-auto mb-3" style="height:80px; width:200px;">
+    <p>overflow-auto: Jab content ziada ho jaye to scroll bar aata hai.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet, assumenda.</p>
+  </div>
+
+</body>
+</html>
